@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    touch-action: manipulation;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Prevent iOS Safari viewport auto-zoom when tapping form controls */
+  @media (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Flagship Spatial Glass Bento Card */
+  .bento-glass {
+    @apply relative rounded-[28px] border border-slate-200/80 bg-white/85 shadow-[0_14px_38px_-14px_rgba(15,23,42,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-xl dark:border-white/[0.09] dark:bg-white/[0.04] dark:shadow-[0_24px_54px_-16px_rgba(0,0,0,0.65),inset_0_1px_0_rgba(255,255,255,0.12)];
+  }
+
+  .bento-glass-hover {
+    @apply bento-glass transition-all duration-300 hover:border-emerald-500/40 hover:shadow-[0_24px_56px_-14px_rgba(16,185,129,0.22),inset_0_1px_0_rgba(255,255,255,0.22)] dark:hover:border-emerald-400/35;
+  }
+
+  .card-surface {
+    @apply bento-glass;
+  }
+
+  .card-interactive {
+    @apply bento-glass-hover;
+  }
+
+  .dock-glass {
+    @apply border border-slate-200/80 bg-white/80 shadow-[0_12px_36px_-10px_rgba(15,23,42,0.16),inset_0_1px_0_rgba(255,255,255,0.95)] backdrop-blur-2xl dark:border-white/[0.11] dark:bg-[#0D131B]/80 dark:shadow-[0_18px_48px_-12px_rgba(0,0,0,0.75),inset_0_1px_0_rgba(255,255,255,0.12)];
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Ambient Biophilic Mesh Atmosphere */
+.ambient-canvas {
+  background-color: #f2f6f3;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.13), transparent 36%),
+    radial-gradient(circle at 88% 12%, rgba(6, 182, 212, 0.12), transparent 34%),
+    radial-gradient(circle at 75% 88%, rgba(245, 158, 11, 0.08), transparent 36%);
+}
+
+.dark .ambient-canvas {
+  background-color: #070a0f;
+  background-image:
+    radial-gradient(circle at 14% 6%, rgba(16, 185, 129, 0.16), transparent 38%),
+    radial-gradient(circle at 86% 10%, rgba(6, 182, 212, 0.14), transparent 36%),
+    radial-gradient(circle at 50% 92%, rgba(245, 158, 11, 0.09), transparent 40%);
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.55);
+}
