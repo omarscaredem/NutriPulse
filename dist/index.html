@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover"
+    />
+    <title>NutriPulse — Spatial 3D Diet Tracker, Voice Narrator & Gym OS</title>
+    <meta
+      name="description"
+      content="Personalized diet tracker, local country menus, automatic voice food ingredient narrator, AI diet coach, and gym methods."
+    />
+
+    <!-- PWA & Mobile Home Screen Support (iOS & Android) -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="NutriPulse" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#070a0f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f2f6f3" media="(prefers-color-scheme: light)" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-BdaV7Zl7.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-v-JhKrh2.css">
+  </head>
+  <body class="bg-[#070a0f] text-slate-100 antialiased">
+    <div id="root"></div>
+    <script>
+      // Allow double-clicking index.html directly via file:// without a server
+      if (window.location.protocol === 'file:') {
+        var css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = './dist-standalone/style.css';
+        document.head.appendChild(css);
+        var js = document.createElement('script');
+        js.src = './dist-standalone/app.iife.js';
+        js.defer = true;
+        document.body.appendChild(js);
+      }
+    </script>
+  </body>
+</html>

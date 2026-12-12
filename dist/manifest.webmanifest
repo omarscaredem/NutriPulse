@@ -1,0 +1,57 @@
+{
+  "id": "/",
+  "name": "NutriPulse — Spatial 3D Diet Tracker & Gym Coach",
+  "short_name": "NutriPulse",
+  "description": "Personalized diet tracker, country food menus, automatic voice ingredient narrator, AI diet coach, and gym methods.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#070a0f",
+  "theme_color": "#070a0f",
+  "categories": ["health", "fitness", "food", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Snap & Narrate Food",
+      "short_name": "Snap Food",
+      "description": "Insert a meal picture for automatic ingredient narration",
+      "url": "/?action=snap",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Ask AI Diet Coach",
+      "short_name": "AI Coach",
+      "description": "Chat with your always-on nutrition concierge",
+      "url": "/?tab=coach",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Gym Methods Studio",
+      "short_name": "Gym",
+      "description": "Start a guided workout session with rest timer",
+      "url": "/?tab=gym",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
